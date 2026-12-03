@@ -1,72 +1,9 @@
-{
- "handle": "@bolsaen1minuto",
- "escenas": [
-  {
-   "tipo": "gancho",
-   "dur": 3.2,
-   "etiqueta_superior": "HOY EN EL IBEX",
-   "linea1": "GANA UN 71 %",
-   "linea2": "MENOS... Y SUBE",
-   "cifra": "+5,8 %",
-   "color": "verde",
-   "sub": "ArcelorMittal, hoy en bolsa"
-  },
-  {
-   "tipo": "tabla",
-   "dur": 5.4,
-   "etiqueta_superior": "QUÉ PASÓ",
-   "titulo": "Resultados de 9 meses",
-   "filas": [
-    [
-     "Rovi beneficio",
-     "+67 %",
-     "verde"
-    ],
-    [
-     "Rovi en bolsa",
-     "+6,6 %",
-     "verde"
-    ],
-    [
-     "ArcelorMittal benef.",
-     "−71 %",
-     "rojo"
-    ],
-    [
-     "ArcelorMittal bolsa",
-     "+5,8 %",
-     "verde"
-    ]
-   ],
-   "nota": "Apertura del jueves 5 de noviembre"
-  },
-  {
-   "tipo": "texto",
-   "dur": 5.0,
-   "etiqueta_superior": "ROVI",
-   "titulo": "Rovi: lo lógico",
-   "cuerpo": "Gana 162,8 millones, un 67 % más, y la acción sube"
-  },
-  {
-   "tipo": "texto",
-   "dur": 5.5,
-   "etiqueta_superior": "ARCELORMITTAL",
-   "titulo": "ArcelorMittal: lo raro",
-   "cuerpo": "Su beneficio cae de 2.975 a 867 millones de dólares... y la acción también sube"
-  },
-  {
-   "tipo": "texto",
-   "dur": 6.0,
-   "etiqueta_superior": "EL MOTIVO",
-   "titulo": "¿Cómo puede ser?",
-   "cuerpo": "La bolsa no compara con el año pasado: compara con lo que ESPERABA",
-   "despues": "Si esperaba algo peor, un mal dato puede hacer subir la acción"
-  },
-  {
-   "tipo": "leccion",
-   "dur": 6.0,
-   "etiqueta_superior": "LECCIÓN",
-   "texto": "En bolsa no importa si es bueno o malo, importa si es MEJOR o PEOR de lo esperado"
-  }
- ]
-}
+{"handle":"@bolsaen1minuto","escenas":[
+{"tipo":"gancho","dur":3.0,"etiqueta_superior":"AYER EN EL IBEX","linea1":"SE VA EL JEFE","linea2":"Y SE *HUNDE*","acento":"rojo","cifra":"−9,17 %","color":"rojo","sub":"Grifols, el peor del IBEX el miércoles"},
+{"tipo":"texto","dur":4.8,"etiqueta_superior":"QUÉ PASÓ","titulo":"Adiós al CEO","cuerpo":"Grifols anunció la *salida* de su consejero delegado","despues":"De común acuerdo y todavía *sin sustituto*"},
+{"tipo":"tabla","dur":4.6,"etiqueta_superior":"LOS DATOS","titulo":"Grifols el miércoles","filas":[["Acción A","−9,17 %","rojo"],["Precio cierre","9,81 €","blanco"],["Acción B","−13,66 %","rojo"],["En 2026","−8,32 %","rojo"]],"nota":"Cierre del 2 de diciembre"},
+{"tipo":"texto","dur":4.8,"etiqueta_superior":"POR QUÉ","titulo":"¿Por qué tanto?","cuerpo":"Los analistas valoraban *muy bien* su gestión: menos deuda y más transparencia","despues":"Sin él, nadie sabe quién llevará el timón"},
+{"tipo":"cifra","dur":3.6,"etiqueta_superior":"EL DATO","titulo":"Las acciones B, aún peor","cifra":"−13,66 %","color":"rojo","sub":"la otra clase de acciones de *Grifols*","acento":"rojo"},
+{"tipo":"texto","dur":4.2,"etiqueta_superior":"QUÉ SIGNIFICA","titulo":"La duda sale cara","cuerpo":"Si el inversor no sabe qué viene, solo se queda a un *precio más bajo*"},
+{"tipo":"leccion","dur":5.2,"texto":"En bolsa no solo compras una empresa: también compras a *quien la dirige*"}
+]}
